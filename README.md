@@ -1,11 +1,12 @@
 <h1 align="center">Hola, me llamo Valeria Lopez</h1>
-<h3 align="center">Soy estudiante de ing de sistemas</h3>
+<h3 align="center">Soy estudiante de ingeniería de sistemas</h3>
 
-- 🌱 I’m currently learning **kotlin y c++**
-
-- 💬 Ask me about **java, css, html, php**
-
-- 📫 How to reach me **valeriuslopezpinto@gmail.com**
+### 🚀 Actualmente:
+- Aprendiendo **Kotlin** y **C++**  
+- Desarrollando una app de **recetas de cócteles** (JSON, XML, almacenamiento de datos)  
+- Fortaleciendo bases en **Java, HTML, CSS y PHP**
+  
+### 📫 Contacto **valeriuslopezpinto@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
