@@ -1,18 +1,41 @@
-<h1 align="center">Hola, me llamo Valeria Lopez</h1>
-<h3 align="center">Soy estudiante de ingeniería de sistemas</h3>
+# Hi, I'm Valeria 👋
 
-### 🚀 Actualmente:
-- Aprendiendo **Kotlin** y **C++**  
-- Desarrollando una app de **recetas de cócteles** (JSON, XML, almacenamiento de datos)  
-- Fortaleciendo bases en **Java, HTML, CSS y PHP**
-  
-### 📫 Contacto **valeriuslopezpinto@gmail.com**
+**Backend developer · Node.js / Express / TypeScript · PostgreSQL**
+La Paz, Bolivia 🇧🇴 · Remote · English / Español
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/valerialopez2606" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="valerialopez2606" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/valelop2606" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="valelop2606" height="30" width="40" /></a>
+I build REST APIs and full-stack web apps that are tested, documented and deployed, not just "working on my machine".
+Open to **freelance projects**: APIs, integrations, bug fixing and MVPs.
+
+---
+
+### 🔧 What I can help with
+
+- **REST APIs** with Express or NestJS: auth (JWT), validation, role-based access, OpenAPI/Swagger docs
+- **PostgreSQL / MongoDB** data modeling, migrations, transactions and query fixes
+- **Bug hunting and code audits**: finding and documenting issues in existing backends
+- **Full-stack MVPs** with a React frontend, deployed on Vercel, Render or Neon with CI/CD
+- **AI features**: LLM-powered assistants grounded on your own data
+
+### ⭐ Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**RepoLens**](https://github.com/valelop2606/repolens) | Upload a repository and get an interactive knowledge base, auto-generated docs and an AI assistant that answers questions about the code. Built in a hackathon; still being improved. | NestJS · React · MongoDB · AWS Bedrock · property-based tests |
+| [**Wallet**](https://github.com/valelop2606/Wallet) · [live demo](https://wallet-frontend-lake.vercel.app) | Personal finance app. Every balance change is atomic (a single Postgres transaction). Includes zod validation, Swagger docs and API integration tests. | Express · TypeScript · PostgreSQL · React · GitHub Actions |
+| [**Backend bug audit**](https://github.com/valelop2606/BackendProyecto1_Fork/tree/main/bugs-backend) | 30 bugs found and documented in a NestJS API: routing conflicts, security, N+1 queries, transactions, validation. | NestJS · MongoDB · Swagger · Docker |
+
+### 🛠️ Stack
+
+**Backend:** Node.js, Express, NestJS, TypeScript, REST, JWT, zod
+**Data:** PostgreSQL, MongoDB, SQL
+**Frontend:** React, Vite, Tailwind CSS
+**Testing & DevOps:** Vitest, Jest, supertest, GitHub Actions, Docker, Vercel, Render, Neon
+**Also:** Python, Kotlin (Android), PHP
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,ts,postgres,mongodb,react,tailwind,docker,githubactions,vercel,python" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### 📫 Contact
+
+- LinkedIn: [valerialopez2606](https://linkedin.com/in/valerialopez2606)
