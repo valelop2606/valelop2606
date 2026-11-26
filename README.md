@@ -38,4 +38,6 @@ Open to **freelance projects**: APIs, integrations, bug fixing and MVPs.
 
 ### 📫 Contact
 
+- Email: [valeriuslopezpinto@gmail.com](mailto:valeriuslopezpinto@gmail.com)
+- Portfolio: [valelop2606.github.io](https://valelop2606.github.io)
 - LinkedIn: [valerialopez2606](https://linkedin.com/in/valerialopez2606)
