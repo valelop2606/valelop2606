@@ -20,7 +20,7 @@ Open to **freelance projects**: APIs, integrations, bug fixing and MVPs.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**RepoLens**](https://github.com/valelop2606/repolens) | Upload a repository and get an interactive knowledge base, auto-generated docs and an AI assistant that answers questions about the code. Built in a hackathon; still being improved. | NestJS · React · MongoDB · AWS Bedrock · property-based tests |
+| [**RepoLens**](https://github.com/valelop2606/repolens) | Upload a repository and get an interactive knowledge base, auto-generated docs and an AI assistant that answers questions about the code. Built spec-first with Kiro in Código Facilito's AWS-sponsored bootcamp. [Live demo](https://repolens-web-nqo7.onrender.com). | NestJS · React · MongoDB · Gemini · Kiro · property-based tests |
 | [**Wallet**](https://github.com/valelop2606/Wallet) · [live demo](https://wallet-frontend-lake.vercel.app) | Personal finance app. Every balance change is atomic (a single Postgres transaction). Includes zod validation, Swagger docs and API integration tests. | Express · TypeScript · PostgreSQL · React · GitHub Actions |
 | [**Backend bug audit**](https://github.com/valelop2606/BackendProyecto1_Fork/tree/main/bugs-backend) | 30 bugs found and documented in a NestJS API: routing conflicts, security, N+1 queries, transactions, validation. | NestJS · MongoDB · Swagger · Docker |
 
